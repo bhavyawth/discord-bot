@@ -1,0 +1,6 @@
+import dotenv from 'dotenv';
+dotenv.config();
+
+export const DISCORD_TOKEN = process.env.DISCORD_TOKEN;
+export const TMDB_API_KEY = process.env.TMDB_API_KEY;
+export const CLIENT_ID = process.env.CLIENT_ID;
